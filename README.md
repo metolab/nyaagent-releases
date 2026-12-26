@@ -7,4 +7,4 @@ NyaAgent 的程序：节点（`nyaagent-agent`）、面板（`nyaagent-server`�
 - GitHub：<https://github.com/metolab/nyaagent-releases/releases>
 - cnb.cool：<https://cnb.cool/lynmoe/nyaagent-release/-/releases>
 
-每个版本带清单 `release.json`（各文件的大小与 sha256）和它的 Ed25519 签名 `release.json.sig`；面板只认签过名的清单。
+每个版本带清单 `release.json`：各文件的大小与 sha256，以及对清单的 Ed25519 签名。面板只认签过名的清单。
